@@ -41,7 +41,22 @@ class AppRepository(private val context: Context) {
             .filter { it.packageName != self }
             .filter { !isSystemApp(it.packageName) }
             .map { it.copy(isFavorite = favorites.contains(it.packageName)) }
-            .sortedWith(compareByDescending<AppEntry> { it.isFavorite }.thenBy { it.label.lowercase() })
+            .sortedWith(
+                compareBy<AppEntry> { appOrder(it.packageName) }
+                    .thenByDescending { it.isFavorite }
+                    .thenBy { it.label.lowercase() }
+            )
+    }
+
+    private fun appOrder(packageName: String): Int {
+        return when (packageName) {
+            "com.wbd.stream" -> 0
+            "com.netflix.ninja" -> 1
+            "com.spotify.tv.android" -> 2
+            "com.google.android.youtube.tv" -> 3
+            "com.android.vending" -> 4
+            else -> 5
+        }
     }
 
     private fun isSystemApp(packageName: String): Boolean {

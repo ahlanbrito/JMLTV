@@ -4,6 +4,12 @@ What it is
 A lightweight home screen for Android TV. Built for remote control navigation, fast startup, and a clean dark interface. No ads, no tracking, no internet permission.
 This repository also includes a small ADB script for TV performance and storage cleanup (without uninstalling apps).
 
+Preview
+![JMLTV home](assets/home.png)
+
+Navigation
+![JMLTV navigation](assets/demo.gif)
+
 Install on TV
 
 Option A: Install with ADB

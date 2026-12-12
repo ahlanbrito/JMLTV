@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer focus ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7CC7FF"
+        android:strokeWidth="3.5"
+        android:pathData="M54,30 A24,24 0 1,1 53.99,30 Z" />
+    <!-- Inner dot -->
+    <path
+        android:fillColor="#7CC7FF"
+        android:pathData="M54,48 A6,6 0 1,1 53.99,48 Z" />
+    <!-- Corner marks (focus frame) -->
+    <path
+        android:fillColor="#F2F5F9"
+        android:pathData="M34,38 L34,32 L40,32 L40,35 L37,35 L37,38 Z" />
+    <path
+        android:fillColor="#F2F5F9"
+        android:pathData="M68,32 L74,32 L74,38 L71,38 L71,35 L68,35 Z" />
+    <path
+        android:fillColor="#F2F5F9"
+        android:pathData="M34,70 L37,70 L37,73 L40,73 L40,76 L34,76 Z" />
+    <path
+        android:fillColor="#F2F5F9"
+        android:pathData="M71,70 L74,70 L74,76 L68,76 L68,73 L71,73 Z" />
+</vector>

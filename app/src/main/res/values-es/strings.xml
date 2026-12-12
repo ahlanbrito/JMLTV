@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Focus Launcher</string>
+    <string name="settings">Ajustes</string>
+    <string name="search">Buscar</string>
+    <string name="search_hint">Buscar apps</string>
+    <string name="profile">Perfil</string>
+    <string name="network">Red</string>
+    <string name="inputs">Entradas</string>
+    <string name="tab_games">Juegos</string>
+    <string name="tab_media">Apps</string>
+    <string name="featured_app">App destacada</string>
+    <string name="media_apps">Apps</string>
+    <string name="favorite_app">Favorito</string>
+    <string name="open_app">Abrir</string>
+    <string name="tv_app">App de TV</string>
+    <string name="app">App</string>
+    <string name="hero_meta_format">%1$s â€¢ %2$s â€¢ Listo para abrir</string>
+    <string name="all_apps">Todas las apps</string>
+    <string name="tv_apps">Apps de TV</string>
+    <string name="show_all_apps">Mostrar todas</string>
+    <string name="show_tv_apps">Solo apps de TV</string>
+    <string name="app_count">%1$d apps</string>
+    <string name="no_apps">No se encontraron apps</string>
+    <string name="add_favorite">Agregar a favoritos</string>
+    <string name="remove_favorite">Quitar de favoritos</string>
+    <string name="app_info">InformaciÃ³n de la app</string>
+    <string name="uninstall">Desinstalar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="cannot_open_app">No se pudo abrir esta app</string>
+    <string name="cannot_open_settings">No se pudo abrir Ajustes</string>
+    <string name="cannot_uninstall">No se pudo desinstalar esta app</string>
+    <string name="favorites">Favoritos</string>
+    <string name="apps">Apps</string>
+</resources>
+

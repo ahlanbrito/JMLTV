@@ -184,12 +184,12 @@ class MainActivity : AppCompatActivity() {
     private fun updateHero(app: AppEntry?) {
         if (app == null) {
             binding.heroTitle.text = getString(R.string.no_apps)
-            binding.heroMeta.text = ""
+            binding.heroMeta.visibility = View.GONE
             return
         }
         binding.heroTitle.text = app.label
-        val type = if (app.isTvApp) getString(R.string.tv_app) else getString(R.string.app)
-        binding.heroMeta.text = getString(R.string.hero_meta_format, type, app.packageName)
+        binding.heroMeta.text = ""
+        binding.heroMeta.visibility = View.GONE
     }
 
     private fun launchApp(entry: AppEntry) {

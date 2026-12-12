@@ -189,7 +189,7 @@
         app:layout_constraintTop_toBottomOf="@id/tabMediaIndicator"
         tools:text="YouTube" />
 
-    <TextView
+        <TextView
         android:id="@+id/heroMeta"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -197,9 +197,10 @@
         android:layout_marginTop="10dp"
         android:textColor="#DCE6FA"
         android:textSize="16sp"
+        android:visibility="gone"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/heroTitle"
-        tools:text="App de TV • com.example • Listo para abrir" />
+        tools:text="" />
 
     <!-- Apps row (bottom) -->
     <androidx.recyclerview.widget.RecyclerView
